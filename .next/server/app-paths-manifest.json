@@ -1,0 +1,21 @@
+{
+  "/api/news/route": "app/api/news/route.js",
+  "/api/projects/route": "app/api/projects/route.js",
+  "/api/send-email/route": "app/api/send-email/route.js",
+  "/api/translatedProject/route": "app/api/translatedProject/route.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/[locale]/[...rest]/page": "app/[locale]/[...rest]/page.js",
+  "/[locale]/about/page": "app/[locale]/about/page.js",
+  "/[locale]/about/projects/page": "app/[locale]/about/projects/page.js",
+  "/[locale]/contacts/page": "app/[locale]/contacts/page.js",
+  "/[locale]/news/page": "app/[locale]/news/page.js",
+  "/[locale]/page": "app/[locale]/page.js",
+  "/[locale]/services/consulting/page": "app/[locale]/services/consulting/page.js",
+  "/[locale]/services/installation/page": "app/[locale]/services/installation/page.js",
+  "/[locale]/partners/page": "app/[locale]/partners/page.js",
+  "/[locale]/services/page": "app/[locale]/services/page.js",
+  "/[locale]/showroom/page": "app/[locale]/showroom/page.js",
+  "/[locale]/services/repair/page": "app/[locale]/services/repair/page.js",
+  "/[locale]/solutions/page": "app/[locale]/solutions/page.js",
+  "/[locale]/about/projects/[slug]/page": "app/[locale]/about/projects/[slug]/page.js"
+}

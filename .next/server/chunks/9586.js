@@ -1,0 +1,1 @@
+"use strict";exports.id=9586,exports.ids=[9586],exports.modules={59586:e=>{e.exports=JSON.parse('{"NewsPage":{"metaTitle":"Новини | Green Technology – Останні оновлення та події","title":"Новини та Блог"}}')}};

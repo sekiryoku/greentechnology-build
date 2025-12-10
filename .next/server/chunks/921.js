@@ -1,0 +1,1 @@
+"use strict";exports.id=921,exports.ids=[921],exports.modules={70921:t=>{t.exports=JSON.parse('{"NotFound":{"metaTitle":"Сторінку не знайдено","title":"404 — Сторінку не знайдено","description":"Вибачте, ми не можемо знайти запитувану сторінку.","homeButton":"На головну"}}')}};

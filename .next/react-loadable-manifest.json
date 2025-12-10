@@ -1,0 +1,33 @@
+{
+  "..\\node_modules\\@sanity\\client\\dist\\index.browser.js -> ./_chunks-es/stegaEncodeSourceMap.js": {
+    "id": 24836,
+    "files": [
+      "static/chunks/4836.d2d514a26f183bca.js"
+    ]
+  },
+  "..\\node_modules\\@sanity\\client\\dist\\index.browser.js -> @sanity/eventsource": {
+    "id": 62805,
+    "files": [
+      "static/chunks/2805.15b22b1454e61992.js"
+    ]
+  },
+  "..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_app": {
+    "id": 35203,
+    "files": [
+      "static/chunks/5203.ab637e2552755463.js"
+    ]
+  },
+  "..\\node_modules\\next\\dist\\client\\index.js -> ../pages/_error": {
+    "id": 86218,
+    "files": [
+      "static/chunks/6218.f10adc5bfc89a78f.js"
+    ]
+  },
+  "app\\[locale]\\news\\components\\NewsList.tsx -> ./NewsListPaginated": {
+    "id": 28306,
+    "files": [
+      "static/chunks/9402-0688f30333c22e99.js",
+      "static/chunks/8306.e6670776a7f79846.js"
+    ]
+  }
+}

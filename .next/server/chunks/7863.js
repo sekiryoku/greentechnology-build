@@ -1,0 +1,1 @@
+"use strict";exports.id=7863,exports.ids=[7863],exports.modules={27863:e=>{e.exports=JSON.parse('{"NewsPage":{"metaTitle":"Новости | Green Technology – Последние обновления и события","title":"Новости и Блог"}}')}};
